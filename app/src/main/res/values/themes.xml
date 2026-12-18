@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <style name="Theme.GameTracker" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/azul</item>
+        <item name="colorPrimaryVariant">@color/azul_grisaceo</item>
+        <item name="colorOnPrimary">@color/texto</item>
+        <item name="colorSecondary">@color/azul</item>
+        <item name="colorOnSecondary">@color/texto</item>
+        <item name="colorSurface">@color/tarjeta</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/cabecera</item>
+        <item name="android:navigationBarColor">@color/fondo</item>
+    </style>
+</resources>
